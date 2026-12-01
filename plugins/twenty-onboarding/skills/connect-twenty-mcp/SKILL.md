@@ -6,7 +6,7 @@ description: >
   of the Twenty onboarding. It recommends a dedicated Claude project, guides a non-technical user through
   connecting their own Twenty workspace to Claude, and runs a first live test.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Before you start — Connect Claude to Twenty
@@ -35,6 +35,8 @@ Then continue the onboarding inside that project. The context document (`../twen
 If a Twenty tool is available, call `list_object_metadata_names`. If it answers, skip to **4. First live test**. If several Twenty workspaces are connected, ask which one is theirs.
 
 ## 1. Find the workspace address
+
+If the user has no Twenty workspace yet, guide them to create one first: go to **app.twenty.com**, sign up with Google, Microsoft or email; Twenty creates the workspace, they can skip connecting their mailbox for now (pillar 1 covers it), then pick a trial (30 days with a card, 7 days without). Check these steps with `search_help_center` ("Signup") if anything looks different.
 
 Ask for the address they use to open Twenty in their browser (for example `acme.twenty.com`, or their own domain if self-hosted). Explain why: the connection address is built from it.
 

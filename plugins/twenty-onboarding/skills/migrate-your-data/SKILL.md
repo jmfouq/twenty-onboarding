@@ -7,7 +7,7 @@ description: >
   pillar 5 of the Twenty onboarding. It checks the test was conclusive, removes the sample data,
   picks the right import path for the source and volume, and imports real data in a safe order.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Pillar 5 — Migrate your data

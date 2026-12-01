@@ -8,7 +8,7 @@ description: >
   is the right CRM for their business, then migrate their data, keeps a
   project context document up to date, and computes progress from the real state of the workspace.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Twenty Onboarding — Hub and progress

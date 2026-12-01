@@ -19,6 +19,7 @@ Video walkthrough: https://www.loom.com/share/4921f481f4a64c2b94aa4f4691d11e88
 
 You need a paid Claude plan (Pro, Max, Team or Enterprise). Plugins work in Claude on the web and in the desktop app.
 
+0. Create your Twenty workspace at https://app.twenty.com and connect it to Claude (Customize → Connectors → Add custom connector, address `https://<your-workspace>/mcp`).
 1. In Claude, open **Customize → Plugins** and click **Add**.
 2. Choose **Add marketplace**, then **Add from a repository**, and enter `jmfouq/twenty-onboarding`.
 3. Add the **twenty-onboarding** plugin from that marketplace.

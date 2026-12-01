@@ -7,7 +7,7 @@ description: >
   teams lose time and revenue, turns it into context saved in the project, and uses it to calibrate
   pillars 2 and 3.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Where your teams lose time and revenue

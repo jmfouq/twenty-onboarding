@@ -7,7 +7,7 @@ description: >
   turns the answers into a data model, creates it after approval, seeds realistic sample data by default so the
   user can judge Twenty on something concrete, connects mailbox and calendar, and teaches the user how to have that conversation with Claude.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Pillar 1 — A data model that perfectly fits your customer engagement

@@ -8,7 +8,7 @@ description: >
   of the right person at the right moment of the customer cycle: views, Kanban, dashboard, record
   pages designed on a mockup then configured, and optionally roles.
 metadata:
-  version: "0.6.0"
+  version: "0.6.1"
 ---
 
 # Pillar 2 — A user experience that perfectly fits your users

@@ -11,7 +11,7 @@
       "name": "twenty-onboarding",
       "source": "./plugins/twenty-onboarding",
       "description": "Test in a few hours whether Twenty fits your business, hands-on with Claude, on realistic sample data: data model, user experience, automations and AI, your own apps, then data migration.",
-      "version": "0.6.0"
+      "version": "0.6.1"
     }
   ]
 }
