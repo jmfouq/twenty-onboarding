@@ -7,7 +7,7 @@ description: >
   at pillar 3 (automation and AI) of the Twenty onboarding. It turns the team's processes into
   workflows and AI steps, writes a coaching skill for Twenty's AI chat, and connects other apps.
 metadata:
-  version: "0.6.1"
+  version: "0.6.2"
 ---
 
 # Pillar 3 — Custom automations and AI to optimise your sales machine

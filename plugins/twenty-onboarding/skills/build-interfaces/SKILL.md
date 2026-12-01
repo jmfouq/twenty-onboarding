@@ -5,17 +5,17 @@ description: >
   "make a kanban", "build a dashboard", "customize the company page", "redesign the opportunity or
   contact page", "mock up a record page", "organize the sidebar", "set up roles and permissions",
   or is at pillar 2 (interfaces) of the Twenty onboarding. It puts the right information in front
-  of the right person at the right moment of the customer cycle: views, Kanban, dashboard, record
+  of the right person at the right moment of the customer cycle: work queues, views, dashboard, record
   pages designed on a mockup then configured, and optionally roles.
 metadata:
-  version: "0.6.1"
+  version: "0.6.2"
 ---
 
 # Pillar 2 — A user experience that perfectly fits your users
 
-Goal: each person who opens Twenty sees what they need for their job and for where the customer stands (prospect, deal in progress, customer to onboard, renewal). Four blocks, in any order, plus one optional: **views**, **Kanban pipeline**, **dashboard**, **record pages**, and *optionally* **roles and permissions**. Start with the blocks that answer the user's critical pains (context document).
+Goal: each person who opens Twenty sees what they need for their job and for where the customer stands (prospect, deal in progress, customer to onboard, renewal). Four blocks, in any order, plus one optional: **views**, **work queues**, **dashboard**, **record pages**, and *optionally* **roles and permissions**. Start with the blocks that answer the user's critical pains (context document).
 
-Explain in plain words first: "A view is a saved way of looking at a list. A Kanban board shows deals as cards moving through stages. A dashboard turns your data into live charts. A record page is what you see when you open a company, a deal or a contact. Roles decide who sees what."
+Explain in plain words first: "A view is a saved way of looking at a list. A Kanban board shows records as cards moving through stages. A dashboard turns your data into live charts. A record page is what you see when you open a company, a deal or a contact. Roles decide who sees what."
 
 ## Before touching the workspace
 
@@ -30,11 +30,11 @@ Short interview (each question with a *why I'm asking*), reusing pillar 1 (teams
 - "At each moment of the customer cycle (new lead, deal in progress, signed, onboarding, renewal), what must the person in charge see?" *Why: this tells us which views and which record page tabs matter.*
 - "What numbers does a manager check every week?" *Why: these become the dashboard.*
 
-Turn this into a short plan: 2–4 views, the Kanban, a dashboard of 3–4 widgets, one record page to redesign. Tie each item to a confirmed problem. Wait for a clear yes. Patterns: `references/ui-patterns.md`.
+Turn this into a short plan: 2–4 views, the main work queue, a dashboard of 3–4 widgets, one record page to redesign. Tie each item to a confirmed problem. Wait for a clear yes. Patterns: `references/ui-patterns.md`.
 
-## Block A — Kanban pipeline (I do)
+## Block A — Work queues (I do)
 
-Create the main pipeline as a Kanban view grouped by stage. Show 3–4 fields per card. Ask the user to open it (view name at the top left) and drag a card.
+Build the 1–2 queues the team works from every day, taken from the process the user described: a deal pipeline, prospects to work, leads to process, an account's relationship map, business signals to act on… A Kanban grouped by stage when the work moves through stages, otherwise a filtered list. Show 3–4 fields per card or column. Ask the user to open it (view name at the top left) and act on one record.
 
 ## Block B — Views (we do, then you do)
 

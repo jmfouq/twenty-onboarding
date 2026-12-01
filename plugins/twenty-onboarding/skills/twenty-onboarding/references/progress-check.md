@@ -16,7 +16,7 @@ Use only metadata tools. Twenty tool names may carry a server prefix; use whiche
 ## Pillar 2 — User experience (4 blocks + 1 optional)
 
 - Views: `get_views` → at least one custom view, and the user built one by hand (ask).
-- Kanban: a KANBAN view on a process object.
+- Work queue: a Kanban or filtered view on the object the team works from.
 - Dashboard: `list_dashboards` → at least one.
 - Record page: `list_record_page_layouts` → customised tabs or widgets on Company, Opportunity or Person.
 - Optional, roles: `list_roles` → custom role or adjusted Member role, or skipped.

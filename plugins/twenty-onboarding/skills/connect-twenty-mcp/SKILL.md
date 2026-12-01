@@ -6,7 +6,7 @@ description: >
   of the Twenty onboarding. It recommends a dedicated Claude project, guides a non-technical user through
   connecting their own Twenty workspace to Claude, and runs a first live test.
 metadata:
-  version: "0.6.1"
+  version: "0.6.2"
 ---
 
 # Before you start — Connect Claude to Twenty

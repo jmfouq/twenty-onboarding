@@ -7,7 +7,7 @@ description: >
   or is at pillar 4 (your own apps) of the Twenty onboarding. It explains configuration vs code and
   when to code, then builds a first app with Claude Code, with a quote engine as the worked example.
 metadata:
-  version: "0.6.1"
+  version: "0.6.2"
 ---
 
 # Pillar 4 — Vibe-code your own business apps

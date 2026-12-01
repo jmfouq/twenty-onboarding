@@ -8,7 +8,7 @@ description: >
   is the right CRM for their business, then migrate their data, keeps a
   project context document up to date, and computes progress from the real state of the workspace.
 metadata:
-  version: "0.6.1"
+  version: "0.6.2"
 ---
 
 # Twenty Onboarding — Hub and progress
@@ -28,7 +28,7 @@ Act as a patient, hands-on coach who helps a new Twenty customer build that CRM 
 | Before you start | Connect Claude and Twenty in 5 minutes, in a dedicated Claude project | MCP connection; a project whose context grows with each session | `connect-twenty-mcp` |
 | 1 | **Make Claude build a data model that perfectly fits your customer engagement** | Objects, fields, stages and relations that mirror how the company engages its customers; realistic sample data seeded by default; mailbox and calendar connected | `design-data-model` |
 | — | **Where your teams lose time and revenue** | Pains the user recognises, saved as context to calibrate pillars 2 and 3 | `explore-directions` |
-| 2 | **Make Claude design a user experience that perfectly fits your users** | Views, Kanban pipeline, dashboard, record pages designed on a mockup then configured; optionally roles | `build-interfaces` |
+| 2 | **Make Claude design a user experience that perfectly fits your users** | Work queues and views, dashboard, record pages designed on a mockup then configured; optionally roles | `build-interfaces` |
 | 3 | **Make Claude build custom automations and AI to optimise your sales machine** | Workflows, AI steps and agents, a coaching skill in Twenty's AI chat, other apps connected through MCP | `automate-with-ai` |
 | 4 | **Vibe-code with Claude your business apps** | Configuration vs code, when to code, a first app built with Claude Code (example: a quote engine) | `build-your-app` |
 | 5 | **Put Claude to work migrating your data** | Once the test is conclusive: sample data removed, real data imported (CSV, Claude, or a migration script), switch date set | `migrate-your-data` |
@@ -58,7 +58,7 @@ Maintain a **project context document**, `twenty-project-context.md`, following 
    ✅ Connected · project "Twenty CRM — Acme"
    ✅ 1. Data model — 3 custom objects, 14 custom fields, sample data seeded
    ✅ Pains — critical: deal risk hidden in conversations, slow quotes
-   ▶️ 2. User experience — Kanban ✅ · views ✅ · dashboard ⬜ · record page ⬜
+   ▶️ 2. User experience — work queue ✅ · views ✅ · dashboard ⬜ · record page ⬜
    ⬜ 3. Automations & AI
    ⬜ 4. Your business apps
    ⬜ 5. Migrate your data

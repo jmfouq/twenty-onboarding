@@ -4,9 +4,14 @@ Pick from these to fill the plan; adapt names to the user's vocabulary and langu
 
 ## Views by role
 
+Examples to adapt, not a template: start from the process the user described.
+
 | Role | View | Object | Type | Filter / sort |
 |---|---|---|---|---|
 | Salesperson | My pipeline | Opportunity | Kanban by stage | Owner = me |
+| SDR | Leads to process | Person or custom Lead object | Table | Status new; sort by created date |
+| Account manager | Relationship map | Person, on the company page | Related-records table | Grouped by role or influence |
+| Anyone | Signals to act on | Custom signal object | Kanban by status | Status new; sort by date |
 | Salesperson | To follow up this week | Opportunity | Table | Close date this week, stage not won/lost; sort by close date |
 | Manager | Team pipeline | Opportunity | Kanban by stage | All open; card shows amount and owner |
 | Manager | Stuck deals | Opportunity | Table | Not updated for 14+ days, stage open; sort by amount |
