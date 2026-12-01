@@ -15,6 +15,8 @@ The journey:
 
 ## Install
 
+Video walkthrough: https://www.loom.com/share/4921f481f4a64c2b94aa4f4691d11e88
+
 You need a paid Claude plan (Pro, Max, Team or Enterprise). Plugins work in Claude on the web and in the desktop app.
 
 1. In Claude, open **Customize → Plugins** and click **Add**.
