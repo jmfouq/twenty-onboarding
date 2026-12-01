@@ -1,0 +1,17 @@
+{
+  "name": "twenty-onboarding",
+  "owner": {
+    "name": "Jean-Marie"
+  },
+  "metadata": {
+    "description": "Hands-on onboarding to Twenty CRM with Claude."
+  },
+  "plugins": [
+    {
+      "name": "twenty-onboarding",
+      "source": "./plugins/twenty-onboarding",
+      "description": "Test in a few hours whether Twenty fits your business, hands-on with Claude, on realistic sample data: data model, user experience, automations and AI, your own apps, then data migration.",
+      "version": "0.6.0"
+    }
+  ]
+}

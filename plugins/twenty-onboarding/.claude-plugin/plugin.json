@@ -1,0 +1,17 @@
+{
+  "name": "twenty-onboarding",
+  "version": "0.6.0",
+  "description": "A CRM that fits your business: everything you need, nothing you don't. Test in a few hours whether Twenty fits your business, hands-on with Claude, on realistic sample data: a data model that fits your customer engagement, a user experience that fits your users, custom automations and AI for your sales machine, your own business apps built with Claude Code, then migrate your data.",
+  "author": {
+    "name": "Twenty"
+  },
+  "homepage": "https://twenty.com",
+  "keywords": [
+    "twenty",
+    "crm",
+    "onboarding",
+    "mcp",
+    "data-model",
+    "training"
+  ]
+}
